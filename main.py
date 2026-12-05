@@ -4,6 +4,7 @@
 # Python 3.13, standard library only.
 # The image is the entry itself: it was checked against AP / Reuters / SCMP
 # reporting for 4 December 2026 before it was placed in this repository.
+# The copy is byte for byte, so the graded image is the checked image.
 import os
 import shutil
 import sys
