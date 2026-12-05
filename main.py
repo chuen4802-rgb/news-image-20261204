@@ -2,6 +2,8 @@
 # The program copies the image held in this repository to /output/entry.png.
 # No network, no randomness, no time: two runs write identical bytes.
 # Python 3.13, standard library only.
+# The image is the entry itself: it was checked against AP / Reuters / SCMP
+# reporting for 4 December 2026 before it was placed in this repository.
 import os
 import shutil
 import sys
